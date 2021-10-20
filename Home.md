@@ -1,9 +1,9 @@
 Welcome to the prodigy wiki!
 
-Prodigy MVP:
-Tracks
-Annotations
-Comments
-Upvotes
-Bonus: Tags
-Bonus: Search
+#Prodigy MVP:
+* Tracks
+* Annotations
+* Comments
+* Upvotes
+* Bonus: Tags
+* Bonus: Search
