@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "tracks": {
+      "1": {
+        "id": 1,
+        "artist_id": 11,
+        "title": "Around the World",
+        "lyrics": "Around the world, around the world Around the world, around the world Around the world, around the world Around the world, around the world"
+      }
+    },
+    "annotations": {
+      "1": {
+        "id": 1,
+        "author_id": 12,
+        "track_id": 1,
+        "annotation_string": "Around the world",
+        "annotation_body": "This phrase is said 144 times in the album version and 80 times in the radio edit. This song was found to be one of the most repetitive Top Billboard 100 hits by computer scientist Colin Morris."
+      }
+    },
+    "upvotes": {
+      "1": {
+        "id": 1,
+        "author_id": "10",
+        "annotation_id": 1
+      }
+    },
+    "users": {
+      "1": {
+        "id": 10,
+        "username": "daft_punk_fan666"
+      },
+      "2": {
+        "id": 11,
+        "username": "Daft_Punk"
+      },
+      "3": {
+        "id": 12,
+        "username": "AnthonyFantano"
+      }
+    }
+  },
+  "ui": {
+    "loading": true,
+    "modal": false
+  },
+  "errors": {
+    "login": [
+      "Incorrect username/password combination"
+    ]
+  },
+  "session": {
+    "currentUserId": 10
+  }
