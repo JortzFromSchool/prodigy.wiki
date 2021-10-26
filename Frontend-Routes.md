@@ -3,7 +3,7 @@
 
 * Root
   * App
-    *`NavHeader`
+    * `NavHeader`
       * `SearchBar`
       * `NavLinks`
       * `LoginHeader`
