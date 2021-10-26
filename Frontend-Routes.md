@@ -24,7 +24,7 @@
 * `annotations/:track_id`
   * `annotationInfo`
   * `annotation/:user_id`
-    * UserInfo
+    * `UserInfo`
   * `likes/:annotation_id` 
 
 
