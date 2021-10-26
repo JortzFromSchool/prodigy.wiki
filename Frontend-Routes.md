@@ -10,7 +10,7 @@
       * `SignUpHeader`
 * /login
   * `LoginForm`
-    *[Main Component]
+    * [Main Component]
 ***
 # [Main Component] either:
 * `/tracks`
