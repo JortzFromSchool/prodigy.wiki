@@ -21,8 +21,8 @@
 * `/tracks/:id`
   * `TrackDetails`
   * `TrackLyrics`
-    *`TrackLyricsItems`
-      *`Upvotes`
+    * `TrackLyricsItems`
+      * `Upvotes`
 
 
   
