@@ -18,14 +18,11 @@
 * `/users`
   * `TopCommunityMembers`
 # or...
-* `/track/:id`
+* `/tracks/:id`
   * `TrackDetails`
   * `TrackLyrics`
-* `annotations/:track_id`
-  * `annotationInfo`
-  * `annotation/:user_id`
-    * `UserInfo`
-  * `likes/:annotation_id` 
+    *`TrackLyricsItems`
+      *`Upvotes`
 
 
   
