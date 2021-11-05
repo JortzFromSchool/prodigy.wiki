@@ -16,6 +16,6 @@
 * `POST /api/annotations/` - posts an annotation for a specific track
 * `PATCH /api/annotations/:id` - edit an annotation
 * `DELETE /api/annotations/:id` - delete an annotation
-## Likes
-* `POST /api/likes` - like an annotation
-* `DELETE /api/likes/:id` - delete a like
+## Upvotes
+* `POST /api/upvotes` - like an annotation
+* `DELETE /api/upvotes/:id` - delete a like
