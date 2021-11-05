@@ -15,16 +15,25 @@
 * index on session_token, unique: true
 
 ## Tracks Table
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| artist_id   | integer   | not null, indexed, foreign key |
-| lyrics      | string    | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| artist_id    | integer   | not null, indexed, foreign key |
+| lyrics       | text      | not null                       |
+| description  | text      |                                |
+| album_id     | integer   | not null                       |
+| producer_id  | integer   | not null                       |
+| track_number | integer   |                                |
+| views        | integer   |                                |
+| genre        | string    | not null                       |
+| title        | string    | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
 
 * index on artist_id
 * artist_id references users
+* index on producer_id
+* producer_id references users
 
 ## Annotations Table
 | Column Name       | Data Type | Details                        |
@@ -39,6 +48,17 @@
 
 * index on author_id, references users
 * index on track_id references tracks
+
+## Comments Table
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| track_id    | integer   | not null, indexed, foreign key |
+| author_id   | integer   | not null, indexed, foreign key |
+| body        | text      | not null                       |
+
+* index on track_id, refences tracks
+* index on author_id, references users
 
 ## Upvotes Table
 | Column Name   | Data Type | Details                        |
