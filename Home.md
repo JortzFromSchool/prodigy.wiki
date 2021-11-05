@@ -1,5 +1,7 @@
 Welcome to the prodigy wiki!
 
+[Prodigy Heroku](https://prodigy-genius.herokuapp.com/#/)
+
 # Prodigy Wiki Pages:
 * [MVP List](https://github.com/JortzFromSchool/prodigy/wiki/MVP)
 * [Backend Routes](https://github.com/JortzFromSchool/prodigy/wiki/Backend-Routes)
